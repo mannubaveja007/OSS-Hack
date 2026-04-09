@@ -1,0 +1,38 @@
+# Development files
+.git
+.github
+.vscode
+.idea
+.DS_Store
+
+# Tests
+test/
+__tests__/
+*.test.js
+*.spec.js
+coverage/
+
+# Documentation source
+docs/
+
+# Config files
+.eslintrc*
+.prettierrc*
+.editorconfig
+tsconfig.json
+jest.config.*
+
+# CI
+.travis.yml
+.circleci/
+.gitlab-ci.yml
+
+# Artifacts
+*.log
+*.tgz
+
+# Gemini
+.gemini/
+
+# Dependencies
+node_modules/

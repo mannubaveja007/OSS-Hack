@@ -1,0 +1,53 @@
+{
+  "name": "gsec-scanner",
+  "version": "1.0.0",
+  "description": "Scan git commit history for leaked secrets, API keys, and tokens by username. Find what was deleted but never truly gone.",
+  "type": "module",
+  "main": "src/lib/scanner.js",
+  "bin": {
+    "git-secrets-scanner": "./bin/cli.js",
+    "gsec": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "git",
+    "secrets",
+    "scanner",
+    "security",
+    "api-keys",
+    "tokens",
+    "passwords",
+    "leak-detection",
+    "cli",
+    "devops",
+    "devsecops"
+  ],
+  "author": "mannubaveja",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mannubaveja/git-secrets-scanner"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "bullmq": "^5.73.3",
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0",
+    "ioredis": "^5.10.1",
+    "ora": "^8.2.0",
+    "uuid": "^13.0.0"
+  }
+}
